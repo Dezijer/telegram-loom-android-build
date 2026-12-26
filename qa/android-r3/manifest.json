@@ -1,0 +1,46 @@
+{
+  "app_pin": "c254ae4e7791c0b8623537ba83f402be45b7135e",
+  "app_loom_gitlink": "411869a86767ef95c17ab6398cb04ed27016e7f1",
+  "app": {
+    "packages/TelegramHost/Android/build.sh": {
+      "pre": {
+        "bytes": 4418,
+        "sha256": "0125a585504525b501fa107ff3375290c703ef6dc67fbab6e3dae2b532b2cb98",
+        "blob": "3de939ddd184bf276d5bcd30ff647fbb6ff498fc"
+      },
+      "post": {
+        "bytes": 6719,
+        "sha256": "7d86c98b06f0d144e002e63b922c5efe6576ef6281d108d40c0315b47cdbc8b7",
+        "blob": "8b023d5120169721521608a07fe2acb7ae4af2db"
+      }
+    },
+    "packages/TelegramHost/Package.swift": {
+      "pre": {
+        "bytes": 10142,
+        "sha256": "0193adcd51fe8c91486132424cbbbc3bfd8f6b7e1c15a3951a5aa9a789db5df3",
+        "blob": "51054ea5e21777d662eeffabc57309d6dafa86b3"
+      },
+      "post": {
+        "bytes": 10349,
+        "sha256": "d5a13cb3037ea75e6ca02df790773e1d2cabdb3d91cb4cc9d3206ae90632548d",
+        "blob": "7c3e5488a5e30d6ae7e2317faf5f8fd64dc30d81"
+      }
+    }
+  },
+  "loom": {
+    "Devkit/desktop/Package.swift": {
+      "bytes": 8618,
+      "sha256": "52b56c4e0a7a272b3b7a6e10bc3c00dcf313484f03da0d1f49e2934a5bf8d4ff",
+      "blob": "d991f5e421c4ebfe9044c8c51809a0f4cdf8e9b1"
+    },
+    "Devkit/android/java/org/telegram/loom/android/LoomHostActivity.java": {
+      "bytes": 6783,
+      "sha256": "e934dcb23dbb25cb63fcf639218a838d83aa3b0678aa01678b5346ac990f8d31",
+      "blob": "556ab9b4ba19f6cd39391fa74ff34008615d4579"
+    }
+  },
+  "compatibility_patch_sha256": "2aeaddec673cdbae1eb02c38bb039e227b7926ca4cef82e0a1ccb67381dbb715",
+  "test_build_sha256": "9dac9f0e007cb27376642d2df1ac3dd35535a13895b180c1915b4135ffa1c857",
+  "keyboard_fix_included": false,
+  "scope": "R3 optimized current public preview, no #4547 keyboard fix, no native device result. Compared to published R2 recipe; latest app build not yet tested. Linux build manifest and host shell only; Loom condition already merged."
+}

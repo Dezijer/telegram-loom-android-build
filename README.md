@@ -1,2 +1,22 @@
-# telegram-loom-android-build
-Manual public-source ARM64 Android Release preview build for Telegram Loom. Unofficial test builds, not a Telegram distribution.
+# Telegram Loom Android R3 (review candidate)
+
+**This is an optimized ARM64 preview, not an official Play Store release.** The authentic public app is pinned at c254ae4e7791c0b8623537ba83f402be45b7135e, with its exact Loom gitlink 411869a86767ef95c17ab6398cb04ed27016e7f1. The published code still contains the keyboard IME surface resize described in #4547; this build must not be presented as fixing it. The Android manifest is debuggable and build.sh uses a freshly generated debug certificate even when CONFIGURATION=release. The older R2 signing key is not available here; compare certificates before attempting any update. Do not uninstall or alter an existing installation/account to force it.
+
+Manual dispatch only, in a new public build-only repository Dezijer/telegram-loom-android-build with the workflow on its default branch. No PR/fork event execution; no paid runner, no use of account/session/user API credentials or saved keys. **APK artifact is public.** No native phone test or sample launch is claimed.
+
+The prior successful public runner recipe is at https://github.com/ymiletsgo-design/telegram-macos/blob/25cc3d9d3cdba842ac9f857c037effee134f5224/.github/workflows/android-linux-release-build-r2.yml . R2 measured approximately 70 minutes total on Ubuntu 24.04 x64, 4 CPUs, 15 GiB RAM + 3 GiB swap and 75 GiB free disk before native compile; native output grew by 11 GiB. This recipe checks capacity at multiple stages and aborts without paid fallback. R3 is not yet natively built and changed dependency graph may expose additional build failures.
+
+Compatibility overlay only changes two build-related files. build.sh output matches the previously verified R2 exact hash. Package.swift's R2 host-only condition was rebased mechanically to the latest condensed manifest. The previously required Loom condition is already present upstream, so there is NO Loom patch and no keyboard behavior patch. The runner verifies exact pre/post hashes, all public gitlinks, and Linux graph equivalence before starting native compilation. Script tests use controlled compiler/package/signing boundaries. Genuine APK verification checks signer, zip alignment, package/ABI metadata, ELF, DEX, resources, and release Info.plist without user API credential keys. The result must not be called installed or tested on a real device.
+
+Public toolchain pins, source IDs and exact compatibility patch are listed in qa/android-r3. Inspect all the files before dispatch.
+
+## Local review performed
+
+Cloud Linux x86_64, Python 3.12; no Swift/NDK installed there and only 1.4 GB disk free, so no native APK built locally. Exact base app build.sh and Package.swift source Git blob hashes verified against public upstream; git apply --check and patch application succeeded. build.sh output byte-identical to R2 verified previously. Bash syntax and YAML parsing passed (manual workflow_dispatch only). Six real-shell controlled fixture checks with original 512x512 icon verified against its public SHA256 57900021cc21a842ed8b1af50955f3ab7cf12883a2e6bd1d4ca80d75b5422528: stock test failed as expected (Linux sysctl hw.ncpu absent), patched 6/6 passed. Actual latest Swift package dump/compile, native APK generation and phone launch remain unverified and are gated in the runner. At last recheck #4547 still lacks a public fix and official Loom host Java blob is unchanged.
+
+## Before any run
+
+1. Independently review these 8 files. If a genuine #4547 fix has now landed, do not silently reuse the old pin: re-pin the exact public app and Loom pair, re-evaluate compatibility and update hashes/label.
+2. Create a new minimal public repository named Dezijer/telegram-loom-android-build only if the owner approves that public destination. Put these files on its default branch (including the hidden workflow file). No private download repository or existing fork visibility changes, no artifacts or history copied from old personal/delivery repositories. Enable standard Actions if needed; do not configure secrets or paid/larger runners.
+3. In that new repository, Actions -> Build ARM64 release preview (R3, keyboard fix NOT included) -> Run workflow on default branch. The job is manual-only and guarded to that exact public repo. Check it stays on standard ubuntu-24.04 and aborts if resource/manifest/source gates fail.
+4. Wait for successful build and obtain the artifact. Verify the APK hash and signer receipt, read BUILD-SCOPE.txt, and deliver only as experimental Release preview; do not claim #4547 fixed or phone tested. The public artifact is available for 3 days. Never uninstall an existing app to force a signature mismatch.
