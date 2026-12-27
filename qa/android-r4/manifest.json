@@ -1,0 +1,116 @@
+{
+  "app_pin": "628d6c8b089f8ceb970334bcb5e8c1b5d55f4d80",
+  "app_loom_gitlink": "8b1e4142494e75168c4ed4ce01cc195707738e2b",
+  "selected_loom": "f05574ca53ce8c1063372d61fdefc4533cb6681a",
+  "loom_advance_commits": 4,
+  "app": {
+    "packages/TelegramHost/Android/build.sh": {
+      "pre": {
+        "bytes": 4418,
+        "sha256": "0125a585504525b501fa107ff3375290c703ef6dc67fbab6e3dae2b532b2cb98",
+        "blob": "3de939ddd184bf276d5bcd30ff647fbb6ff498fc"
+      },
+      "post": {
+        "bytes": 6719,
+        "sha256": "7d86c98b06f0d144e002e63b922c5efe6576ef6281d108d40c0315b47cdbc8b7",
+        "blob": "8b023d5120169721521608a07fe2acb7ae4af2db"
+      }
+    },
+    "packages/TelegramHost/Package.swift": {
+      "pre": {
+        "bytes": 10266,
+        "sha256": "5deb6b3e340358345be12d7c6a49a545fc425e094113b877f80d01f27c63ca2d",
+        "blob": "4286359ecc877d0554193b845b84f1af81afa683"
+      },
+      "post": {
+        "bytes": 10473,
+        "sha256": "f773fdb98f9a0aa78c5333bff48d187ffd09945e811e70fc14c6b57feef13ed2",
+        "blob": "759340be1c5940ab8c4081051b5d6ba7380fc833"
+      }
+    }
+  },
+  "stock_app": {
+    "Telegram-Mac/Assets.xcassets/AppIcon.appiconset/Logo_512.png": {
+      "bytes": 127262,
+      "sha256": "57900021cc21a842ed8b1af50955f3ab7cf12883a2e6bd1d4ca80d75b5422528",
+      "blob": "1de65d50f989d9c7ebaf2ee65f8482b7943ae24c"
+    },
+    "tools/engine/stage.py": {
+      "bytes": 16923,
+      "sha256": "9843e2ddba203e7685f46fee9ec290d8e8666c3bd0a5359cb1aded4e18a04730",
+      "blob": "330fa56e749af4e2e114a5617c12cdaeaa43c48e"
+    },
+    "packages/FeatureScreensUI/Sources/CrashSignalMarker/CrashReportLinux.c": {
+      "bytes": 18703,
+      "sha256": "62060475f42544c490b7dca236eefb4114a188635580b0cb69263efcb746e2ef",
+      "blob": "389bf928e2b61398be4999bf7cf806394712c530"
+    },
+    "packages/TelegramHost/Android/AndroidManifest.xml": {
+      "bytes": 1256,
+      "sha256": "02ab7c12f65d747aeeddd5f8312d628aba3e7405de5e55392feb70c05c7c1374",
+      "blob": "b527f6a8de18712ae6690e1f0078ff04ecc5c38c"
+    },
+    "packages/TelegramHost/Android/toolset.json": {
+      "bytes": 146,
+      "sha256": "59884bdd74fcd3469c4c4336c2de56f07ba398312dcf1c5e56737fdf7a19969b",
+      "blob": "50b72225c7236d8d33703595fd8903030fdb64f6"
+    },
+    "packages/TelegramHost/Android/pack.py": {
+      "bytes": 4803,
+      "sha256": "2dec31280bb2959413c5950a7086574dc7f456bb5df7c7538eb93f1cc7569643",
+      "blob": "431334633b5f60647b82a3785bcfd64c769f44d4"
+    },
+    "packages/TelegramHost/Android/exports.map": {
+      "bytes": 71,
+      "sha256": "d53da8e0e9b3f37c0dd4aebf0a5bc3cb22a3de5da3e1a068ff9c685505904537",
+      "blob": "8988cf02894fab960c19c4b802555e950dca0817"
+    }
+  },
+  "loom": {
+    "Devkit/desktop/Package.swift": {
+      "bytes": 8618,
+      "sha256": "52b56c4e0a7a272b3b7a6e10bc3c00dcf313484f03da0d1f49e2934a5bf8d4ff",
+      "blob": "d991f5e421c4ebfe9044c8c51809a0f4cdf8e9b1"
+    },
+    "Devkit/android/Cargo.lock": {
+      "bytes": 110739,
+      "sha256": "111dbd70ee88aa8aee9a3aaa12423a2e8293e88f2e1afabb7f06ede1a267f374",
+      "blob": "1df4b51a2a67fd1149ae5c48cd9d6ad5536a91fb"
+    },
+    "Devkit/android/Cargo.toml": {
+      "bytes": 719,
+      "sha256": "ceb2e40e0ed2a8e7a8b12ecf7c4b29dd5507b76bf2cd907bf207b38dd341d9c8",
+      "blob": "de86cb304a92a0faca4dfe5a488fa22f3733930f"
+    },
+    "Devkit/gpui/src/desktop/window.rs": {
+      "bytes": 123126,
+      "sha256": "224c977c08827aaea7316d00337eaa71a4df95255b8b25e47bb6179c27b04625",
+      "blob": "6a9bcdb4ff56ce3a71694c3f336bd0feb61d647f"
+    },
+    "Devkit/gpui/src/desktop/frame.rs": {
+      "bytes": 21579,
+      "sha256": "14a65a8bf023f3f809afa03511188672de624295011d8a37c261009cb7965b94",
+      "blob": "05f38fc55f29aad275b83bb582c6b1baf7e6a7d5"
+    },
+    "Devkit/android/java/org/telegram/loom/android/LoomHostActivity.java": {
+      "bytes": 6950,
+      "sha256": "0b5a479cc80a03ad9b5771524bdf3af8589e6ce7f9309b36fedbb8e216d3f7fe",
+      "blob": "f00343d496525515399336e673cd10b26ed89433"
+    },
+    "Devkit/android/platform/src/activity.rs": {
+      "bytes": 6016,
+      "sha256": "5bedb7349e584635cdf0c43d3491e805080336b8ddc1d6b9c084c8a23cce8596",
+      "blob": "7ec1315cb037d329107a7269da3f09e6f5f61d1a"
+    },
+    "Devkit/android/platform/src/window.rs": {
+      "bytes": 13402,
+      "sha256": "c2fb1eb030cf56d15498a992f4e2dc0a4e5226606d3cc0534c4729d42930cf07",
+      "blob": "f63c4a9e5a693aa431c118f114f50b9067e84c84"
+    }
+  },
+  "compatibility_patch_sha256": "d954ead42f2779e2a54c577f3e9a7d6ab5b66826700d4541bba1e0c764273385",
+  "test_build_sha256": "9dac9f0e007cb27376642d2df1ac3dd35535a13895b180c1915b4135ffa1c857",
+  "keyboard_fix_included": true,
+  "crash_fix_included": true,
+  "scope": "R4 optimized ARM64 public preview; official app + official Loom advanced four commits beyond the app gitlink to include accepted #4080; #4558 is upstream app code; no native phone/login or performance result."
+}

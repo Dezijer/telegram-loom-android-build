@@ -1,4 +1,4 @@
-name: Build ARM64 release preview (R3, keyboard fix NOT included)
+name: Build ARM64 release preview (R4, accepted keyboard source)
 on:
   workflow_dispatch:
 permissions:
@@ -36,18 +36,18 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: TelegramMessenger/telegram-macos
-          ref: c254ae4e7791c0b8623537ba83f402be45b7135e
+          ref: 628d6c8b089f8ceb970334bcb5e8c1b5d55f4d80
           path: app
           persist-credentials: false
           submodules: false
           fetch-depth: 1
       - name: Build and verify the app
         shell: bash
-        run: bash recipe/qa/android-r3/runner.sh
+        run: bash recipe/qa/android-r4/runner.sh
       - name: Upload only verified public APK and sanitized receipts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: telegram-loom-android-r3-release-preview-keyboard-not-fixed
+          name: telegram-loom-android-r4-release-preview
           path: public-apk/
           if-no-files-found: error
           retention-days: 3
